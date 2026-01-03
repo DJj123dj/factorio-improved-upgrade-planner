@@ -1,0 +1,19 @@
+{
+  "name": "improved-upgrade-planner",
+  "version": "1.0.0",
+  "title": "Improved Upgrade Planner",
+  "author": "DJj123dj",
+  "homepage": "https://example.com",
+  "description": "Adds turrets, big power poles & substations to the upgrade planner.",
+  "factorio_version": "2.0",
+  "dependencies": [
+    "base"
+  ],
+  "quality_required": false,
+  "rail_bridges_required": false,
+  "space_travel_required": false,
+  "spoiling_required": false,
+  "freezing_required": false,
+  "segmented_units_required": false,
+  "expansion_shaders_required": false
+}
